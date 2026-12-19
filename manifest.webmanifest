@@ -1,0 +1,10 @@
+{
+  "name": "Wuthering Waves Performance Lab",
+  "short_name": "WWPL",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#08111f",
+  "theme_color": "#09111f",
+  "lang": "zh-Hant",
+  "description": "鳴潮畫質與效能分析工具原型"
+}

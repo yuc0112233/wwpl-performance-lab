@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09111f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="WW Performance Lab">
+<link rel="manifest" href="manifest.webmanifest">
+<title>WW Performance Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#08111f;--panel:#101d30;--panel2:#14243a;--line:#263a55;--txt:#edf5ff;--muted:#9eb1c9;--cyan:#62d8f5;--green:#71e0b1;--amber:#ffd17a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 500px at 90% -10%,#17385a 0%,transparent 60%),var(--bg);color:var(--txt);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 16px calc(24px + env(safe-area-inset-bottom))}
+header{padding:22px 2px 18px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.16em;font-weight:800}.brand{font-size:27px;font-weight:850;letter-spacing:-.04em;margin:7px 0}.sub{color:var(--muted);font-size:13px}
+.status{display:inline-flex;gap:7px;align-items:center;border:1px solid #2e735e;color:var(--green);border-radius:30px;padding:6px 10px;font-size:11px;margin-top:13px}
+.dot{width:7px;height:7px;background:var(--green);border-radius:50%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:linear-gradient(145deg,var(--panel),#0d1929);border:1px solid var(--line);border-radius:17px;padding:15px;margin-bottom:11px;box-shadow:0 8px 24px #0002}
+.card h2{font-size:14px;margin:0 0 12px}.metric{font-size:25px;font-weight:800;letter-spacing:-.04em}.metric small{font-size:11px;color:var(--muted);font-weight:500;letter-spacing:0}.hint{font-size:11px;color:var(--muted);margin-top:5px;line-height:1.5}
+.section{font-size:11px;color:var(--cyan);font-weight:800;letter-spacing:.13em;margin:22px 3px 10px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #26364a;font-size:13px}.row:last-child{border:0}.row span:last-child{color:var(--muted);text-align:right}
+button,select,input{font:inherit}button{border:0;border-radius:12px;padding:12px 14px;background:linear-gradient(100deg,#1e9dbd,#3977da);color:white;font-weight:750;width:100%;margin-top:9px}
+button.secondary{background:#1a2c43;border:1px solid var(--line);color:var(--txt)}button.warn{background:#513b20;color:#ffe0a7}
+label{display:block;font-size:12px;color:var(--muted);margin:10px 0 5px}select,input{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:#0a1728;color:var(--txt)}
+.pill{display:inline-block;border-radius:20px;background:#17364b;color:var(--cyan);padding:5px 9px;font-size:11px;margin:3px 4px 3px 0}
+.notice{border-left:3px solid var(--amber);padding:9px 11px;background:#2b251b;border-radius:0 10px 10px 0;color:#f8dca8;font-size:12px;line-height:1.55}
+.good{color:var(--green)!important}.log{font-size:12px;color:var(--muted);line-height:1.6;padding:8px 0;border-bottom:1px solid var(--line)}
+footer{text-align:center;color:#71859f;font-size:10px;padding:18px 0}
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">DEVICE-TUNED GAME COMPANION</div>
+ <div class="brand">Wuthering Waves<br>Performance Lab</div>
+ <div class="sub">鳴潮智慧畫質與效能分析 · iPhone 原型版 1.0</div>
+ <div class="status"><i class="dot"></i> 本機設定已載入 · 離線可用</div>
+</header>
+
+<div class="grid">
+ <div class="card"><div class="hint">裝置原型</div><div class="metric" style="font-size:19px">iPhone 16 Pro Max</div><div class="hint">A18 Pro · 6.9 吋</div></div>
+ <div class="card"><div class="hint">最佳化策略</div><div class="metric" style="font-size:19px">畫質優先</div><div class="hint">避免明顯掉幀</div></div>
+</div>
+
+<div class="section">01 / SMART PROFILE</div>
+<div class="card">
+ <h2>建議遊戲配置</h2>
+ <div class="row"><span>畫質預設</span><span class="good">高畫質起始配置</span></div>
+ <div class="row"><span>幀率目標</span><span>先測 60 FPS 穩定性</span></div>
+ <div class="row"><span>陰影與特效</span><span>高，若持續掉幀再降一級</span></div>
+ <div class="row"><span>解析度</span><span>先使用遊戲內高解析選項</span></div>
+ <div class="row"><span>長時間遊玩</span><span>每 20–30 分鐘檢查熱感</span></div>
+ <div class="notice" style="margin-top:12px">這是測試起點，不是已驗證的最佳值。請以遊戲內實際選項與連續遊玩測試為準。iPhone 機身發熱時，優先降低高負載特效或幀率目標。</div>
+</div>
+
+<div class="section">02 / DEVICE & CONNECTION</div>
+<div class="grid">
+ <div class="card"><div class="hint">網路模式</div><div class="metric" style="font-size:20px">Wi-Fi + 5G</div><div class="hint">可手動比較</div></div>
+ <div class="card"><div class="hint">外接散熱</div><div class="metric" style="font-size:20px">未配置</div><div class="hint">避免悶住手機背面</div></div>
+</div>
+<div class="card">
+ <h2>連線品質自我檢查</h2>
+ <label for="net">目前使用的連線</label>
+ <select id="net"><option>Wi-Fi</option><option>5G</option><option>4G/LTE</option></select>
+ <label for="ping">遊戲內觀察到的延遲（ms，可留空）</label>
+ <input id="ping" type="number" min="0" max="2000" placeholder="例如 38">
+ <button id="netSave">記錄連線測試</button>
+ <div id="netResult" class="hint">尚無測試紀錄。建議在相同遊戲場景分別測 Wi-Fi 與 5G。</div>
+</div>
+
+<div class="section">03 / PERFORMANCE CHECK</div>
+<div class="card">
+ <h2>遊玩測試紀錄</h2>
+ <div class="hint">本工具不會直接讀取鳴潮的即時 FPS、GPU 或遊戲溫度。請依遊戲內可見資訊或實際體感填寫。</div>
+ <label for="fps">觀察到的平均 FPS</label>
+ <select id="fps"><option value="">選擇</option><option>30</option><option>45</option><option>60</option><option>其他／不確定</option></select>
+ <label for="heat">機身熱度</label>
+ <select id="heat"><option>微溫</option><option>溫熱</option><option>明顯發熱</option><option>過熱警示／系統降亮度</option></select>
+ <label for="stutter">卡頓情況</label>
+ <select id="stutter"><option>沒有明顯卡頓</option><option>偶爾掉幀</option><option>頻繁掉幀</option><option>載入／場景切換卡頓</option></select>
+ <label for="minutes">連續遊玩時間（分鐘）</label>
+ <input id="minutes" type="number" min="1" max="600" value="20">
+ <button id="saveTest">儲存本次測試</button>
+ <button class="secondary" id="recommend">分析並產生調整建議</button>
+ <div id="advice" class="hint" aria-live="polite">完成一筆測試後即可產生更貼近實際狀況的建議。</div>
+</div>
+
+<div class="section">04 / TEST HISTORY</div>
+<div class="card">
+ <h2>本機測試紀錄</h2>
+ <div id="history" class="hint">尚無紀錄。資料只儲存在此瀏覽器。</div>
+ <button class="secondary" id="export">匯出測試紀錄（JSON）</button>
+ <button class="warn" id="clear">清除本機紀錄</button>
+</div>
+
+<div class="section">05 / SAFETY NOTES</div>
+<div class="card">
+ <h2>安全與相容性</h2>
+ <div class="row"><span>遊戲檔案修改</span><span class="good">不進行</span></div>
+ <div class="row"><span>遊戲程序注入</span><span class="good">不進行</span></div>
+ <div class="row"><span>反作弊繞過</span><span class="good">不進行</span></div>
+ <div class="row"><span>系統效能控制</span><span>僅提供建議</span></div>
+ <p class="hint">iOS 第三方網頁程式不能強制控制其他 App 的 GPU、CPU、幀率或熱管理。請勿在充電且高負載時以棉被、枕頭或密閉外殼覆蓋手機。</p>
+</div>
+<footer>WWPL 1.0 · Prototype · Local-first · Not affiliated with Kuro Games</footer>
+
+<script>
+const KEY='wwpl_records_v1';
+const $=id=>document.getElementById(id);
+const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch{return []}};
+const write=a=>localStorage.setItem(KEY,JSON.stringify(a));
+let last=null;
+function escapeHTML(value){
+ return String(value ?? '').replace(/[&<>"']/g, ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function render(){
+ const a=read();
+ $('history').innerHTML=a.length?a.slice().reverse().map(x=>`<div class="log"><b>${escapeHTML(x.date)}</b><br>${escapeHTML(x.fps)} FPS · ${escapeHTML(x.heat)} · ${escapeHTML(x.stutter)} · ${escapeHTML(x.minutes)} 分鐘${x.network?` · ${escapeHTML(x.network)}`:''}</div>`).join(''):'尚無紀錄。資料只儲存在此瀏覽器。';
+}
+$('saveTest').onclick=()=>{
+ const fps=$('fps').value;if(!fps){$('advice').textContent='請先選擇觀察到的 FPS。';return}
+ last={date:new Date().toLocaleString('zh-TW'),fps,heat:$('heat').value,stutter:$('stutter').value,minutes:Number($('minutes').value)||20,network:$('net').value};
+ const a=read();a.push(last);write(a);render();$('advice').textContent='測試已儲存。按「分析並產生調整建議」查看下一步。';
+};
+$('recommend').onclick=()=>{
+ const a=read();const x=a[a.length-1];if(!x){$('advice').textContent='目前沒有測試資料，請先完成並儲存一次測試。';return}
+ let s=[];
+ if(x.heat==='明顯發熱'||x.heat==='過熱警示／系統降亮度')s.push('機身熱度偏高：先降低陰影、特效或幀率其中一項，並讓手機背面保持通風。');
+ if(x.stutter==='頻繁掉幀'||x.stutter==='偶爾掉幀')s.push('出現掉幀：先將幀率目標固定在較穩定的檔位，再逐項降低高負載特效，不要一次全部調低。');
+ if(x.stutter==='載入／場景切換卡頓')s.push('若只在載入或場景切換卡頓，檢查可用儲存空間與網路穩定性，這不一定是 GPU 畫質設定造成。');
+ if(x.fps==='60'&&x.heat==='微溫'&&x.stutter==='沒有明顯卡頓')s.push('目前狀態良好：保留現有畫質設定，再延長測試至 30–45 分鐘確認熱穩定性。');
+ if(x.fps==='30')s.push('觀察值為 30 FPS：確認遊戲內幀率選項與場景負載，再逐項測試畫質設定。');
+ if(!s.length)s.push('目前資料不足以判斷瓶頸。請在相同場景再測一次，並比較 Wi-Fi 與 5G。');
+ $('advice').textContent=s.join(' ');
+};
+$('netSave').onclick=()=>{
+ const v=$('ping').value;const n=$('net').value;
+ $('netResult').textContent=v?`${n} 測試紀錄：${v} ms。請在相同地點與相同遊戲場景重複測試，並以遊戲內延遲為準。`:`已選擇 ${n}。填入遊戲內延遲後可作比較。`;
+};
+$('export').onclick=()=>{
+ const blob=new Blob([JSON.stringify(read(),null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='wwpl-test-records.json';a.click();URL.revokeObjectURL(url);
+};
+$('clear').onclick=()=>{if(confirm('確定清除本機所有測試紀錄？')){localStorage.removeItem(KEY);render();$('advice').textContent='紀錄已清除。'}};
+render();
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
+</script>
+</body>
+</html>
